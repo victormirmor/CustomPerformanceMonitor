@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8475683000964990182
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1120.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1974761981967192406, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2334623830255500722, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: m_Name
+      value: Alba_Blue_delantal_unlit Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8553165049733298560, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 494e7d526ff585fc781679ef434b9c54, type: 2}
+    m_RemovedComponents:
+    - {fileID: 682567666712647762, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5b66976cf2e4fc9ce909b949b78bbe67, type: 3}

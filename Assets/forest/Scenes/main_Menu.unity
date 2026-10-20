@@ -310,7 +310,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &263463703
 RectTransform:
   m_ObjectHideFlags: 0
@@ -320,15 +320,15 @@ RectTransform:
   m_GameObject: {fileID: 263463702}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.5000005, y: 2.5000005, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 489208736}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 758, y: -217}
-  m_SizeDelta: {x: 121.79, y: 45.102}
+  m_AnchoredPosition: {x: 210.9, y: -59.3}
+  m_SizeDelta: {x: 100, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &263463704
 MonoBehaviour:
@@ -381,11 +381,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: f475d3ba064408241a9c159024548e4a, type: 3}
-    m_FontSize: 14
+    m_Font: {fileID: 12800000, guid: 53f9b1ac817d6003aa94441639a44c06, type: 3}
+    m_FontSize: 11
     m_FontStyle: 0
     m_BestFit: 1
-    m_MinSize: 10
+    m_MinSize: 0
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -393,7 +393,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 0.5.9.4.5
+  m_Text: 0.5.10.4.5
 --- !u!222 &263463707
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6421,11 +6421,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 61387db61942bc043bfb45dc7f962944, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  IsFullScreen: 0
   DropdownResolution: {fileID: 1179413098792250792}
   DropdownQuality: {fileID: 1179413098199979166}
   DropdownShadows: {fileID: 1179413097743045744}
-  DropdownVsync: {fileID: 2656814565373510254}
-  DropdownantiAliasing: {fileID: 2656814565373510254}
   DropdownScreen: {fileID: 2656814565373510254}
 --- !u!114 &1179413098799246991
 MonoBehaviour:
