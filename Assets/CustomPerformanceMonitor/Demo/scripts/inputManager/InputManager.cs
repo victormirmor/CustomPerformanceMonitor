@@ -1,9 +1,9 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace MiJuego.InputAdaptador
+namespace CrossInput
 {
-    public static class CrossPlatformInputManager
+    public static class InputManager
     {
         private static Player inputActions;
 

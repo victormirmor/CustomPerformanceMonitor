@@ -1,5 +1,5 @@
 using UnityEngine;
-using MiJuego.InputAdaptador;
+using CrossInput;
 
 [RequireComponent(typeof(CharacterController))]
 public class PlayerMove : MonoBehaviour
@@ -38,13 +38,13 @@ public class PlayerMove : MonoBehaviour
         switch (playerIndex)
         {
             case PlayerIndex.Player1:
-                inputVector = CrossPlatformInputManager.GetMovement();
-                isRunPressed = CrossPlatformInputManager.GetButtonDown("Run1") || CrossPlatformInputManager.GetButtonDown("Fire1");
+                inputVector = InputManager.GetMovement();
+                isRunPressed = InputManager.GetButtonDown("Run1") || InputManager.GetButtonDown("Fire1");
                 break;
 
             case PlayerIndex.Player2:
-                inputVector = CrossPlatformInputManager.GetRotation();
-                isRunPressed = CrossPlatformInputManager.GetButtonDown("Run2") || CrossPlatformInputManager.GetButtonDown("Fire2");
+                inputVector = InputManager.GetRotation();
+                isRunPressed = InputManager.GetButtonDown("Run2") || InputManager.GetButtonDown("Fire2");
                 break;
         }
 
