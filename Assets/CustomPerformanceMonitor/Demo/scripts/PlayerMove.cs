@@ -1,5 +1,5 @@
 using UnityEngine;
-using CrossInput;
+using Modern;
 
 [RequireComponent(typeof(CharacterController))]
 public class PlayerMove : MonoBehaviour
@@ -38,13 +38,13 @@ public class PlayerMove : MonoBehaviour
         switch (playerIndex)
         {
             case PlayerIndex.Player1:
-                inputVector = InputManager.GetMovement();
-                isRunPressed = InputManager.GetButtonDown("Run1") || InputManager.GetButtonDown("Fire1");
+                inputVector = new Vector2 (InputManager.GetAxis("Horizontal"),InputManager.GetAxis("Vertical"));
+                isRunPressed = InputManager.GetButtonDown("Fire1");
                 break;
 
             case PlayerIndex.Player2:
-                inputVector = InputManager.GetRotation();
-                isRunPressed = InputManager.GetButtonDown("Run2") || InputManager.GetButtonDown("Fire2");
+                inputVector = new Vector2 (InputManager.GetAxis("CameraX"),InputManager.GetAxis("CameraY"));
+                isRunPressed = InputManager.GetButtonDown("Fire2");
                 break;
         }
 

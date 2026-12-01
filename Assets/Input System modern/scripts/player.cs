@@ -28,43 +28,25 @@ public partial class @Player: IInputActionCollection2, IDisposable
             ""id"": ""84d21846-4b9d-4346-b67f-aedd979b58d8"",
             ""actions"": [
                 {
-                    ""name"": ""move"",
+                    ""name"": ""AnalogL"",
                     ""type"": ""Value"",
-                    ""id"": ""13da269a-4c4e-4870-92c0-bfc080dfe553"",
+                    ""id"": ""b09d6bee-59b8-49fa-998d-61925bca60f8"",
                     ""expectedControlType"": ""Vector2"",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": true
                 },
                 {
-                    ""name"": ""rotation"",
+                    ""name"": ""AnalogR"",
                     ""type"": ""Value"",
-                    ""id"": ""a48b321f-92c1-4f7a-b428-d6defb5180db"",
+                    ""id"": ""b0a3e6d0-1cec-41db-97fe-04c310bc6e0d"",
                     ""expectedControlType"": ""Vector2"",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": true
                 },
                 {
-                    ""name"": ""Run1"",
-                    ""type"": ""Button"",
-                    ""id"": ""bc46a78b-5dc3-439c-86a2-4669fadb2262"",
-                    ""expectedControlType"": ""Button"",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false
-                },
-                {
-                    ""name"": ""Run2"",
-                    ""type"": ""Button"",
-                    ""id"": ""28014b15-887d-4895-83f5-5edb289e3645"",
-                    ""expectedControlType"": ""Button"",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false
-                },
-                {
-                    ""name"": ""Fire1"",
+                    ""name"": ""Action1"",
                     ""type"": ""Button"",
                     ""id"": ""a1713031-48fd-4734-8e93-2c2fbd8834d2"",
                     ""expectedControlType"": ""Button"",
@@ -73,9 +55,81 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""initialStateCheck"": false
                 },
                 {
-                    ""name"": ""Fire2"",
+                    ""name"": ""Action2"",
                     ""type"": ""Button"",
                     ""id"": ""e15ce24d-06ab-4c6e-a192-184d3f7de9a0"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Action3"",
+                    ""type"": ""Button"",
+                    ""id"": ""66d1bd8d-59b4-4f2e-9ac5-5d764de1c247"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Action4"",
+                    ""type"": ""Button"",
+                    ""id"": ""bb0b2d76-0049-41d2-ab0e-8692e2e85a5c"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""BumperR"",
+                    ""type"": ""Button"",
+                    ""id"": ""c3655970-acb0-48bc-bed9-230b21ddd8c0"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""BumperL"",
+                    ""type"": ""Button"",
+                    ""id"": ""b2333a0b-2dcf-4750-b00b-ec83579aadbd"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""ShootL"",
+                    ""type"": ""Button"",
+                    ""id"": ""d8bc8fac-b89c-4b2c-bb34-bbf4542cbcb4"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""ShootR"",
+                    ""type"": ""Button"",
+                    ""id"": ""28528b00-065f-4a55-b542-25d9461df94b"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Inventory"",
+                    ""type"": ""Button"",
+                    ""id"": ""7bc0db48-62c2-4dc5-b080-39d965d39234"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""map"",
+                    ""type"": ""Button"",
+                    ""id"": ""1b58b053-b40b-4c0b-a16b-21456a7b48b9"",
                     ""expectedControlType"": ""Button"",
                     ""processors"": """",
                     ""interactions"": """",
@@ -85,221 +139,23 @@ public partial class @Player: IInputActionCollection2, IDisposable
             ""bindings"": [
                 {
                     ""name"": """",
-                    ""id"": ""b8088e37-e091-4279-be58-4ebc8bb0610d"",
-                    ""path"": ""<Gamepad>/dpad"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""move"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""9e84ae92-f8da-4dc4-832c-a51e63f8ea24"",
-                    ""path"": ""<Gamepad>/leftStick"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""move"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""3c20462f-5e78-496f-937c-934bb72187db"",
-                    ""path"": ""<Linux::GameSirG7Pro>/Stick"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""move"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": ""wasd"",
-                    ""id"": ""521c2b45-f6e4-4b46-a385-0f2610879623"",
-                    ""path"": ""2DVector"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""move"",
-                    ""isComposite"": true,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": ""up"",
-                    ""id"": ""eee2e418-6d7e-4edf-9b7d-f23627b28889"",
-                    ""path"": ""<Keyboard>/w"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""keyboard"",
-                    ""action"": ""move"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": true
-                },
-                {
-                    ""name"": ""down"",
-                    ""id"": ""3c4c66e5-acec-435b-9954-9864ef2b0258"",
-                    ""path"": ""<Keyboard>/s"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""keyboard"",
-                    ""action"": ""move"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": true
-                },
-                {
-                    ""name"": ""left"",
-                    ""id"": ""fe0911cc-8df1-47ee-9c33-683c2bb354a8"",
-                    ""path"": ""<Keyboard>/a"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""keyboard"",
-                    ""action"": ""move"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": true
-                },
-                {
-                    ""name"": ""right"",
-                    ""id"": ""4cdb87c7-7b49-452d-8e0d-9d666166b7ec"",
-                    ""path"": ""<Keyboard>/d"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""keyboard"",
-                    ""action"": ""move"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": true
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""026eecd8-2989-4e4d-8820-f4513b6c78ae"",
-                    ""path"": ""<DualShockGamepad>/leftShoulder"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""Run1"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""484f5870-dfb3-485e-974a-d0799c03f727"",
-                    ""path"": ""<SwitchProControllerHID>/leftShoulder"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""Run1"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""63910a31-d0ce-461c-ab07-26dd09136220"",
-                    ""path"": ""<Gamepad>/leftShoulder"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""Run1"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""117a3e9f-0adf-4706-9e9d-46edf38c7ee3"",
-                    ""path"": ""<Keyboard>/q"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""keyboard"",
-                    ""action"": ""Run1"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""b54fccfc-e9fe-45f3-a559-f8f94b1bba8a"",
-                    ""path"": ""<Linux::GameSirG7Pro>/Select"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""g7"",
-                    ""action"": ""Run1"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""b3bf2263-8bca-47b6-8bdc-af5404388151"",
-                    ""path"": ""<DualShockGamepad>/rightShoulder"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""Run2"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""1b253bb2-6032-4867-900b-159bc49e4bde"",
-                    ""path"": ""<SwitchProControllerHID>/rightShoulder"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""Run2"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""df281077-5f40-49f4-bb2b-4c335e3c1cb2"",
-                    ""path"": ""<Gamepad>/rightShoulder"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""gamepad"",
-                    ""action"": ""Run2"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""f4f7dc75-3d88-4aac-b7a6-2eb6cdbed906"",
-                    ""path"": ""<Keyboard>/e"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""keyboard"",
-                    ""action"": ""Run2"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""022aafae-e937-4432-9124-05b52d482339"",
-                    ""path"": ""<Linux::GameSirG7Pro>/Start"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": ""g7"",
-                    ""action"": ""Run2"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
                     ""id"": ""e8186459-e71d-4a5a-a69c-264fa426bb24"",
-                    ""path"": ""<Gamepad>/buttonEast"",
+                    ""path"": ""<Gamepad>/buttonSouth"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""gamepad"",
-                    ""action"": ""Fire1"",
+                    ""action"": ""Action1"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
                     ""id"": ""9b413f4e-f901-4038-af4c-06f42ad87300"",
-                    ""path"": ""<Keyboard>/ctrl"",
+                    ""path"": ""<Keyboard>/shift"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""keyboard"",
-                    ""action"": ""Fire1"",
+                    ""action"": ""Action1"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -310,7 +166,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""g7"",
-                    ""action"": ""Fire1"",
+                    ""action"": ""Action1"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -321,7 +177,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""Fire1"",
+                    ""action"": ""Action1"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -332,7 +188,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""Fire1"",
+                    ""action"": ""Action1"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -343,7 +199,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""gamepad"",
-                    ""action"": ""Fire2"",
+                    ""action"": ""Action2"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -354,7 +210,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""keyboard"",
-                    ""action"": ""Fire2"",
+                    ""action"": ""Action2"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -365,7 +221,7 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""g7"",
-                    ""action"": ""Fire2"",
+                    ""action"": ""Action2"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -376,86 +232,548 @@ public partial class @Player: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""Fire2"",
+                    ""action"": ""Action2"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
-                    ""id"": ""568b216a-996f-42cb-802f-145ce27b9238"",
+                    ""id"": ""380beaa9-8293-44e0-8e28-7ea4a9fef664"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""Action3"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""917be000-bc92-4e9e-8da9-d2bee7b89c45"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""Action3"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""4f4864c7-069e-48ec-a724-bf3147784a99"",
+                    ""path"": ""<Linux::GameSirG7Pro>/TriggerRight"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""Action3"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""68791447-11f2-4bae-bcc9-bbe750863493"",
+                    ""path"": ""<Gamepad>/leftTrigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Action3"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""1c1c68d3-fcbd-44af-a8ed-c8693be4773a"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""Action4"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""1761109c-30bb-43ff-9d34-d495adc0554c"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""Action4"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""364e8434-ca51-4972-b512-3f753cc7ebd5"",
+                    ""path"": ""<Linux::GameSirG7Pro>/TriggerRight"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""Action4"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""1baaeeb4-2e9d-43c4-8100-d0b58cf598c5"",
+                    ""path"": ""<Gamepad>/leftTrigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Action4"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""131a7a6d-a634-4490-9aa6-b0abefa104a1"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""BumperR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""f2c8c7f9-1544-4ebf-b4a3-33bb927bd005"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""BumperR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""703e0455-1118-4331-af45-c43516508103"",
+                    ""path"": ""<Linux::GameSirG7Pro>/TriggerRight"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""BumperR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""c72872f7-d136-4938-b81e-3084a23b6b20"",
+                    ""path"": ""<Gamepad>/leftTrigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""BumperR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""2beb83c8-39d0-43e7-8c3d-3df1919c2178"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""BumperL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""0540db78-d7d3-4f15-bbeb-f6446d5a6c90"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""BumperL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""a4224197-c311-454a-8ee8-316859e37d0b"",
+                    ""path"": ""<Linux::GameSirG7Pro>/TriggerRight"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""BumperL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""994650ba-c924-48c1-8ae3-aaaa89e177d0"",
+                    ""path"": ""<Gamepad>/leftTrigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""BumperL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""040532f3-d675-40da-89fa-246a5711d64e"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""ShootL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""f90b6429-348d-46ee-b602-ae4072c6886c"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""ShootL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""586fa121-100c-44e2-9654-5923724e85e4"",
+                    ""path"": ""<Linux::GameSirG7Pro>/TriggerRight"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""ShootL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""581d7be2-619e-45e9-a8e8-d221ce156367"",
+                    ""path"": ""<Gamepad>/leftTrigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""ShootL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""365e9b01-f53e-4c82-ac65-042ded04e339"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""ShootR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""9b321af9-f752-4c86-ae31-2a842ccbf01d"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""ShootR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""0691e33d-87c9-4506-b777-2807946e712e"",
+                    ""path"": ""<Linux::GameSirG7Pro>/TriggerRight"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""ShootR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""ee5e619c-49f0-467f-9b62-3000f1f960f5"",
+                    ""path"": ""<Gamepad>/rightTrigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""ShootR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""126ba1db-fabb-4569-b816-5049359b0ea9"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""Inventory"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""b18a313c-bc52-47d3-9df1-0bdd78f121fd"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""Inventory"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""ecedc448-ab96-4e27-8e2a-f7607b9e2857"",
+                    ""path"": ""<Linux::GameSirG7Pro>/TriggerRight"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""Inventory"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""e7b55dc0-a4d4-46f5-8d07-fa709afcc184"",
+                    ""path"": ""<Gamepad>/leftTrigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Inventory"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""5c71d279-4c30-409e-89b4-5a5d5d06b0a7"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""map"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""2f0d7bbd-358e-4ae6-856a-dc607fa01aaf"",
+                    ""path"": ""<Keyboard>/shift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""map"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""325c2541-8581-401d-8675-6623149fa9ae"",
+                    ""path"": ""<Linux::GameSirG7Pro>/TriggerRight"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""map"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""f9e20579-59c7-4377-a468-1f5120eded08"",
+                    ""path"": ""<Gamepad>/leftTrigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""map"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""c2482bbb-2898-4b2b-a5fc-635746ea82ee"",
+                    ""path"": ""<Gamepad>/dpad"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""AnalogL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""a9a6c316-0768-4ac3-9aa0-c888f6eaefae"",
                     ""path"": ""<Linux::GameSirG7Pro>/Hat"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""g7"",
-                    ""action"": ""rotation"",
+                    ""action"": ""AnalogL"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": """",
-                    ""id"": ""104b00b6-393e-4e9c-9368-914a139407ff"",
-                    ""path"": ""<Gamepad>/rightStick"",
+                    ""id"": ""680bf937-45f1-4cf1-8ced-4b5827194378"",
+                    ""path"": ""<Gamepad>/leftStick"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""gamepad"",
-                    ""action"": ""rotation"",
+                    ""action"": ""AnalogL"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
                 {
-                    ""name"": ""flechas"",
-                    ""id"": ""0788df85-fd78-4a2d-86c3-12b11bf739bd"",
+                    ""name"": """",
+                    ""id"": ""841eed22-b44d-4d37-8cbc-80cccbc7f7fa"",
+                    ""path"": ""<Linux::GameSirG7Pro>/Stick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""AnalogL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": ""wasd"",
+                    ""id"": ""507a3dd9-b288-49a0-8919-b1d91749f665"",
                     ""path"": ""2DVector"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""rotation"",
+                    ""action"": ""AnalogL"",
                     ""isComposite"": true,
                     ""isPartOfComposite"": false
                 },
                 {
                     ""name"": ""up"",
-                    ""id"": ""a79080f9-b31e-4afc-af7b-9dc289759a58"",
-                    ""path"": ""<Keyboard>/upArrow"",
+                    ""id"": ""b74814ac-23f2-4c6a-b291-8e7dc37aa262"",
+                    ""path"": ""<Keyboard>/w"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""keyboard"",
-                    ""action"": ""rotation"",
+                    ""action"": ""AnalogL"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": true
                 },
                 {
                     ""name"": ""down"",
-                    ""id"": ""1c7ddf2f-c2fe-4b3e-a8c4-2730aa552fbd"",
-                    ""path"": ""<Keyboard>/downArrow"",
+                    ""id"": ""b83118d6-31ed-4ce2-b551-bbf81a11a869"",
+                    ""path"": ""<Keyboard>/s"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""keyboard"",
-                    ""action"": ""rotation"",
+                    ""action"": ""AnalogL"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": true
                 },
                 {
                     ""name"": ""left"",
-                    ""id"": ""6c8c12a2-ee0b-4829-9b1f-3c3dc6188035"",
-                    ""path"": ""<Keyboard>/leftArrow"",
+                    ""id"": ""319e4030-2f13-4a3d-8848-c4557fd45040"",
+                    ""path"": ""<Keyboard>/a"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""keyboard"",
-                    ""action"": ""rotation"",
+                    ""action"": ""AnalogL"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": true
                 },
                 {
                     ""name"": ""right"",
-                    ""id"": ""781ee27e-97e7-4e10-8e3a-f72da0525990"",
+                    ""id"": ""7d8d889f-6992-4a3b-a0ae-f59b27651e07"",
+                    ""path"": ""<Keyboard>/d"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""AnalogL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""flechas"",
+                    ""id"": ""e5379ac3-32f9-48e1-9e61-a501b4c553d5"",
+                    ""path"": ""2DVector"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""AnalogL"",
+                    ""isComposite"": true,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": ""up"",
+                    ""id"": ""f58411d1-5b0f-4e49-88d8-32606a832e9d"",
+                    ""path"": ""<Keyboard>/upArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""AnalogL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""down"",
+                    ""id"": ""33f85471-1937-4843-b7d8-1248b82b11e8"",
+                    ""path"": ""<Keyboard>/downArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""AnalogL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""left"",
+                    ""id"": ""67fb13c6-5a0c-411c-bc26-9f20599c48d5"",
+                    ""path"": ""<Keyboard>/leftArrow"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""keyboard"",
+                    ""action"": ""AnalogL"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""right"",
+                    ""id"": ""f89123f0-e2be-446e-a3e3-9125b3411f31"",
                     ""path"": ""<Keyboard>/rightArrow"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": ""keyboard"",
-                    ""action"": ""rotation"",
+                    ""action"": ""AnalogL"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""cf593610-2719-4203-83f2-52e0a5ac539f"",
+                    ""path"": ""<Mouse>/delta"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""AnalogR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""874c48e5-a417-4a79-a9ac-2dc6e02f401b"",
+                    ""path"": ""<Gamepad>/rightStick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""g7"",
+                    ""action"": ""AnalogR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""295a370d-832c-4a3e-95ca-fe811a4b0fef"",
+                    ""path"": ""<Joystick>/stick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""gamepad"",
+                    ""action"": ""AnalogR"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         },
@@ -1128,12 +1446,18 @@ public partial class @Player: IInputActionCollection2, IDisposable
 }");
         // movement
         m_movement = asset.FindActionMap("movement", throwIfNotFound: true);
-        m_movement_move = m_movement.FindAction("move", throwIfNotFound: true);
-        m_movement_rotation = m_movement.FindAction("rotation", throwIfNotFound: true);
-        m_movement_Run1 = m_movement.FindAction("Run1", throwIfNotFound: true);
-        m_movement_Run2 = m_movement.FindAction("Run2", throwIfNotFound: true);
-        m_movement_Fire1 = m_movement.FindAction("Fire1", throwIfNotFound: true);
-        m_movement_Fire2 = m_movement.FindAction("Fire2", throwIfNotFound: true);
+        m_movement_AnalogL = m_movement.FindAction("AnalogL", throwIfNotFound: true);
+        m_movement_AnalogR = m_movement.FindAction("AnalogR", throwIfNotFound: true);
+        m_movement_Action1 = m_movement.FindAction("Action1", throwIfNotFound: true);
+        m_movement_Action2 = m_movement.FindAction("Action2", throwIfNotFound: true);
+        m_movement_Action3 = m_movement.FindAction("Action3", throwIfNotFound: true);
+        m_movement_Action4 = m_movement.FindAction("Action4", throwIfNotFound: true);
+        m_movement_BumperR = m_movement.FindAction("BumperR", throwIfNotFound: true);
+        m_movement_BumperL = m_movement.FindAction("BumperL", throwIfNotFound: true);
+        m_movement_ShootL = m_movement.FindAction("ShootL", throwIfNotFound: true);
+        m_movement_ShootR = m_movement.FindAction("ShootR", throwIfNotFound: true);
+        m_movement_Inventory = m_movement.FindAction("Inventory", throwIfNotFound: true);
+        m_movement_map = m_movement.FindAction("map", throwIfNotFound: true);
         // UI
         m_UI = asset.FindActionMap("UI", throwIfNotFound: true);
         m_UI_Navigate = m_UI.FindAction("Navigate", throwIfNotFound: true);
@@ -1207,22 +1531,34 @@ public partial class @Player: IInputActionCollection2, IDisposable
     // movement
     private readonly InputActionMap m_movement;
     private List<IMovementActions> m_MovementActionsCallbackInterfaces = new List<IMovementActions>();
-    private readonly InputAction m_movement_move;
-    private readonly InputAction m_movement_rotation;
-    private readonly InputAction m_movement_Run1;
-    private readonly InputAction m_movement_Run2;
-    private readonly InputAction m_movement_Fire1;
-    private readonly InputAction m_movement_Fire2;
+    private readonly InputAction m_movement_AnalogL;
+    private readonly InputAction m_movement_AnalogR;
+    private readonly InputAction m_movement_Action1;
+    private readonly InputAction m_movement_Action2;
+    private readonly InputAction m_movement_Action3;
+    private readonly InputAction m_movement_Action4;
+    private readonly InputAction m_movement_BumperR;
+    private readonly InputAction m_movement_BumperL;
+    private readonly InputAction m_movement_ShootL;
+    private readonly InputAction m_movement_ShootR;
+    private readonly InputAction m_movement_Inventory;
+    private readonly InputAction m_movement_map;
     public struct MovementActions
     {
         private @Player m_Wrapper;
         public MovementActions(@Player wrapper) { m_Wrapper = wrapper; }
-        public InputAction @move => m_Wrapper.m_movement_move;
-        public InputAction @rotation => m_Wrapper.m_movement_rotation;
-        public InputAction @Run1 => m_Wrapper.m_movement_Run1;
-        public InputAction @Run2 => m_Wrapper.m_movement_Run2;
-        public InputAction @Fire1 => m_Wrapper.m_movement_Fire1;
-        public InputAction @Fire2 => m_Wrapper.m_movement_Fire2;
+        public InputAction @AnalogL => m_Wrapper.m_movement_AnalogL;
+        public InputAction @AnalogR => m_Wrapper.m_movement_AnalogR;
+        public InputAction @Action1 => m_Wrapper.m_movement_Action1;
+        public InputAction @Action2 => m_Wrapper.m_movement_Action2;
+        public InputAction @Action3 => m_Wrapper.m_movement_Action3;
+        public InputAction @Action4 => m_Wrapper.m_movement_Action4;
+        public InputAction @BumperR => m_Wrapper.m_movement_BumperR;
+        public InputAction @BumperL => m_Wrapper.m_movement_BumperL;
+        public InputAction @ShootL => m_Wrapper.m_movement_ShootL;
+        public InputAction @ShootR => m_Wrapper.m_movement_ShootR;
+        public InputAction @Inventory => m_Wrapper.m_movement_Inventory;
+        public InputAction @map => m_Wrapper.m_movement_map;
         public InputActionMap Get() { return m_Wrapper.m_movement; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
@@ -1232,46 +1568,82 @@ public partial class @Player: IInputActionCollection2, IDisposable
         {
             if (instance == null || m_Wrapper.m_MovementActionsCallbackInterfaces.Contains(instance)) return;
             m_Wrapper.m_MovementActionsCallbackInterfaces.Add(instance);
-            @move.started += instance.OnMove;
-            @move.performed += instance.OnMove;
-            @move.canceled += instance.OnMove;
-            @rotation.started += instance.OnRotation;
-            @rotation.performed += instance.OnRotation;
-            @rotation.canceled += instance.OnRotation;
-            @Run1.started += instance.OnRun1;
-            @Run1.performed += instance.OnRun1;
-            @Run1.canceled += instance.OnRun1;
-            @Run2.started += instance.OnRun2;
-            @Run2.performed += instance.OnRun2;
-            @Run2.canceled += instance.OnRun2;
-            @Fire1.started += instance.OnFire1;
-            @Fire1.performed += instance.OnFire1;
-            @Fire1.canceled += instance.OnFire1;
-            @Fire2.started += instance.OnFire2;
-            @Fire2.performed += instance.OnFire2;
-            @Fire2.canceled += instance.OnFire2;
+            @AnalogL.started += instance.OnAnalogL;
+            @AnalogL.performed += instance.OnAnalogL;
+            @AnalogL.canceled += instance.OnAnalogL;
+            @AnalogR.started += instance.OnAnalogR;
+            @AnalogR.performed += instance.OnAnalogR;
+            @AnalogR.canceled += instance.OnAnalogR;
+            @Action1.started += instance.OnAction1;
+            @Action1.performed += instance.OnAction1;
+            @Action1.canceled += instance.OnAction1;
+            @Action2.started += instance.OnAction2;
+            @Action2.performed += instance.OnAction2;
+            @Action2.canceled += instance.OnAction2;
+            @Action3.started += instance.OnAction3;
+            @Action3.performed += instance.OnAction3;
+            @Action3.canceled += instance.OnAction3;
+            @Action4.started += instance.OnAction4;
+            @Action4.performed += instance.OnAction4;
+            @Action4.canceled += instance.OnAction4;
+            @BumperR.started += instance.OnBumperR;
+            @BumperR.performed += instance.OnBumperR;
+            @BumperR.canceled += instance.OnBumperR;
+            @BumperL.started += instance.OnBumperL;
+            @BumperL.performed += instance.OnBumperL;
+            @BumperL.canceled += instance.OnBumperL;
+            @ShootL.started += instance.OnShootL;
+            @ShootL.performed += instance.OnShootL;
+            @ShootL.canceled += instance.OnShootL;
+            @ShootR.started += instance.OnShootR;
+            @ShootR.performed += instance.OnShootR;
+            @ShootR.canceled += instance.OnShootR;
+            @Inventory.started += instance.OnInventory;
+            @Inventory.performed += instance.OnInventory;
+            @Inventory.canceled += instance.OnInventory;
+            @map.started += instance.OnMap;
+            @map.performed += instance.OnMap;
+            @map.canceled += instance.OnMap;
         }
 
         private void UnregisterCallbacks(IMovementActions instance)
         {
-            @move.started -= instance.OnMove;
-            @move.performed -= instance.OnMove;
-            @move.canceled -= instance.OnMove;
-            @rotation.started -= instance.OnRotation;
-            @rotation.performed -= instance.OnRotation;
-            @rotation.canceled -= instance.OnRotation;
-            @Run1.started -= instance.OnRun1;
-            @Run1.performed -= instance.OnRun1;
-            @Run1.canceled -= instance.OnRun1;
-            @Run2.started -= instance.OnRun2;
-            @Run2.performed -= instance.OnRun2;
-            @Run2.canceled -= instance.OnRun2;
-            @Fire1.started -= instance.OnFire1;
-            @Fire1.performed -= instance.OnFire1;
-            @Fire1.canceled -= instance.OnFire1;
-            @Fire2.started -= instance.OnFire2;
-            @Fire2.performed -= instance.OnFire2;
-            @Fire2.canceled -= instance.OnFire2;
+            @AnalogL.started -= instance.OnAnalogL;
+            @AnalogL.performed -= instance.OnAnalogL;
+            @AnalogL.canceled -= instance.OnAnalogL;
+            @AnalogR.started -= instance.OnAnalogR;
+            @AnalogR.performed -= instance.OnAnalogR;
+            @AnalogR.canceled -= instance.OnAnalogR;
+            @Action1.started -= instance.OnAction1;
+            @Action1.performed -= instance.OnAction1;
+            @Action1.canceled -= instance.OnAction1;
+            @Action2.started -= instance.OnAction2;
+            @Action2.performed -= instance.OnAction2;
+            @Action2.canceled -= instance.OnAction2;
+            @Action3.started -= instance.OnAction3;
+            @Action3.performed -= instance.OnAction3;
+            @Action3.canceled -= instance.OnAction3;
+            @Action4.started -= instance.OnAction4;
+            @Action4.performed -= instance.OnAction4;
+            @Action4.canceled -= instance.OnAction4;
+            @BumperR.started -= instance.OnBumperR;
+            @BumperR.performed -= instance.OnBumperR;
+            @BumperR.canceled -= instance.OnBumperR;
+            @BumperL.started -= instance.OnBumperL;
+            @BumperL.performed -= instance.OnBumperL;
+            @BumperL.canceled -= instance.OnBumperL;
+            @ShootL.started -= instance.OnShootL;
+            @ShootL.performed -= instance.OnShootL;
+            @ShootL.canceled -= instance.OnShootL;
+            @ShootR.started -= instance.OnShootR;
+            @ShootR.performed -= instance.OnShootR;
+            @ShootR.canceled -= instance.OnShootR;
+            @Inventory.started -= instance.OnInventory;
+            @Inventory.performed -= instance.OnInventory;
+            @Inventory.canceled -= instance.OnInventory;
+            @map.started -= instance.OnMap;
+            @map.performed -= instance.OnMap;
+            @map.canceled -= instance.OnMap;
         }
 
         public void RemoveCallbacks(IMovementActions instance)
@@ -1436,12 +1808,18 @@ public partial class @Player: IInputActionCollection2, IDisposable
     }
     public interface IMovementActions
     {
-        void OnMove(InputAction.CallbackContext context);
-        void OnRotation(InputAction.CallbackContext context);
-        void OnRun1(InputAction.CallbackContext context);
-        void OnRun2(InputAction.CallbackContext context);
-        void OnFire1(InputAction.CallbackContext context);
-        void OnFire2(InputAction.CallbackContext context);
+        void OnAnalogL(InputAction.CallbackContext context);
+        void OnAnalogR(InputAction.CallbackContext context);
+        void OnAction1(InputAction.CallbackContext context);
+        void OnAction2(InputAction.CallbackContext context);
+        void OnAction3(InputAction.CallbackContext context);
+        void OnAction4(InputAction.CallbackContext context);
+        void OnBumperR(InputAction.CallbackContext context);
+        void OnBumperL(InputAction.CallbackContext context);
+        void OnShootL(InputAction.CallbackContext context);
+        void OnShootR(InputAction.CallbackContext context);
+        void OnInventory(InputAction.CallbackContext context);
+        void OnMap(InputAction.CallbackContext context);
     }
     public interface IUIActions
     {
