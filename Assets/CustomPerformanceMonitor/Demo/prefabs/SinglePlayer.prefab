@@ -558,7 +558,7 @@ GameObject:
   - component: {fileID: 5575689369949174242}
   - component: {fileID: 7066234297295961385}
   m_Layer: 0
-  m_Name: AlbaBlueNew
+  m_Name: SinglePlayer
   m_TagString: Alba
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

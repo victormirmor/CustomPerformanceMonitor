@@ -1433,7 +1433,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2340578603762355859, guid: f99428c8d011aa67cb669fadce8154a7, type: 3}
       propertyPath: m_Name
-      value: AlbaBlueNew (2)
+      value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 6221778954578170707, guid: f99428c8d011aa67cb669fadce8154a7, type: 3}
       propertyPath: m_LocalPosition.x
