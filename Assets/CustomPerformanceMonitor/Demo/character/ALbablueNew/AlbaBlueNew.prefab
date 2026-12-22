@@ -559,7 +559,7 @@ GameObject:
   - component: {fileID: 7066234297295961385}
   m_Layer: 0
   m_Name: AlbaBlueNew
-  m_TagString: Player
+  m_TagString: Alba
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -574,7 +574,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.7, y: 0, z: 0}
-  m_LocalScale: {x: 1.5, y: 1.5, z: 1.5}
+  m_LocalScale: {x: 0.0015000004, y: 1.4999993, z: 0.0015000005}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 310961598993949375}
@@ -591,7 +591,7 @@ Animator:
   m_GameObject: {fileID: 2340578603762355859}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: 1751340e2f19dc46987e2763daecfde7, type: 3}
-  m_Controller: {fileID: 22100000, guid: cb32337fb0824856b8e7a406ec9904d5, type: 2}
+  m_Controller: {fileID: 9100000, guid: ca70ec266d1b768abb94ce08f628018f, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
