@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/CustomPerformanceMonitor/Demo/Demo.unity
-    guid: 95e5baee6fcf6cde0ad46ac307bc85da
+    path: Assets/CustomPerformanceMonitor/Demo/Demo_2_Players.unity
+    guid: 5a4cc2e4d76c9f64da1caa50debdb16a
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
